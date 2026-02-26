@@ -1,7 +1,7 @@
 public class FizzBuzzMulty {
 
-    public int current = 1;
-    public int n;
+    private int current = 1;
+    private int n;
 
     public FizzBuzzMulty(int n) {
         this.n = n;
